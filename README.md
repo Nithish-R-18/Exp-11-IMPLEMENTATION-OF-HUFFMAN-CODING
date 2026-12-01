@@ -30,7 +30,7 @@ print the characters and its huffmancode.
 
 ``` Python
 # Step 1: Get the input string
-input_string = "huffman coding"  # Example input string
+input_string = "NITHISH R"  # Example input string
 
 # Step 2: Calculate frequency of each character in the input string
 frequency = {}
@@ -83,7 +83,8 @@ for char, code in huffman_codes.items():
 
 ### Print the characters and its huffmancode
 
-<img width="255" height="302" alt="Screenshot 2026-11-26 230931" src="https://github.com/user-attachments/assets/9c91a26b-ceab-4849-a4a2-a69a4159b570" />
+<img width="256" height="202" alt="Screenshot 2026-12-01 222757" src="https://github.com/user-attachments/assets/d9ecf84f-629e-47a2-b3b4-450b068799b7" />
+
 
 ## Result
 
